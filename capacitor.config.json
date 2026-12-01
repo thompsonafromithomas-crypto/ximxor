@@ -3,6 +3,9 @@
   "appName": "Ximxor",
   "webDir": "www",
   "backgroundColor": "#0A1628",
+  "android": {
+    "appendUserAgent": "XimxorApp"
+  },
   "server": {
     "androidScheme": "https",
     "allowNavigation": [
