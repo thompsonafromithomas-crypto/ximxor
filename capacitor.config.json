@@ -1,0 +1,12 @@
+{
+  "appId": "com.ximxor.app",
+  "appName": "Ximxor",
+  "webDir": "www",
+  "backgroundColor": "#0A1628",
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": [
+      "ximxor.com"
+    ]
+  }
+}
